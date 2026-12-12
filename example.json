@@ -1,0 +1,23 @@
+{
+  "customers": {
+    "C12": "Priority",
+    "C17": "Standard"
+  },
+  "requests": [
+    [
+      "R1",
+      "C12",
+      true
+    ],
+    [
+      "R1",
+      "C12",
+      true
+    ],
+    [
+      "R3",
+      "C17",
+      false
+    ]
+  ]
+}
